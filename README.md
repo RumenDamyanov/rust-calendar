@@ -6,7 +6,6 @@
 [![codecov](https://codecov.io/gh/RumenDamyanov/rust-calendar/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/rust-calendar)
 [![crates.io](https://img.shields.io/crates/v/rumenx-calendar.svg)](https://crates.io/crates/rumenx-calendar)
 [![docs.rs](https://docs.rs/rumenx-calendar/badge.svg)](https://docs.rs/rumenx-calendar)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
 `rumenx-calendar` builds iCalendar documents in Rust. It checks each event when you add it. It does not send mail, open sockets, or depend on a web framework. Your application writes the HTTP response.
 
