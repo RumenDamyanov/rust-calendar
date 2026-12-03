@@ -24,6 +24,8 @@ These crates build documents. Each one has its own API.
 - [rust-feed](https://github.com/RumenDamyanov/rust-feed) — RSS 2.0, Atom 1.0, and JSON Feed 1.1
 - [rust-vcard](https://github.com/RumenDamyanov/rust-vcard) — vCard 3.0 and 4.0
 - [rust-seo](https://github.com/RumenDamyanov/rust-seo) — meta tags, JSON-LD, and a deterministic score
+- [rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation) — Cloudflare country headers and language choice
+- [rust-chatbot](https://github.com/RumenDamyanov/rust-chatbot) — conversation state and a model trait
 
 ## Differences from php-calendar
 
