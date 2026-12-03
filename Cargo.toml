@@ -1,0 +1,31 @@
+[package]
+name = "rumenx-calendar"
+version = "0.1.0-beta.1"
+edition = "2024"
+rust-version = "1.85"
+authors = ["Rumen Damyanov <contact@rumenx.com>"]
+description = "Framework-agnostic iCalendar generator"
+license = "MIT"
+repository = "https://github.com/RumenDamyanov/rust-calendar"
+homepage = "https://github.com/RumenDamyanov/rust-calendar"
+readme = "README.md"
+keywords = ["icalendar", "ics", "calendar", "event", "rfc5545"]
+categories = ["encoding"]
+include = [
+    "/src/**",
+    "/Cargo.toml",
+    "/Cargo.lock",
+    "/LICENSE.md",
+    "/README.md",
+    "/CHANGELOG.md",
+    "/CODE_OF_CONDUCT.md",
+    "/CONTRIBUTING.md",
+    "/SECURITY.md",
+    "/FUNDING.md",
+    "/Makefile",
+]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+thiserror = "2"
+url = "2"
